@@ -1,0 +1,8 @@
+temp,512
+voltage,230
+current,10
+torque,25
+rpm,1500
+duty,70
+direction,0
+can,0x3F0 8 03 80 25 00 00 00 00 00
